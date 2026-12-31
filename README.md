@@ -12,9 +12,18 @@ Repérer les crevasses visibles en été sur des photos aériennes, puis affiche
 
 - [x] `01_exploration.ipynb` : découvrir les données
 - [x] `02_methode_simple.ipynb` : première détection sans IA, qui sert de score à battre
-- [ ] Modèle U-Net avec PyTorch
+- [ ] `03_unet.ipynb` : modèle U-Net avec PyTorch (notebook prêt, entraînement à lancer)
 - [ ] Évaluation finale sur les photos de test
 - [ ] Carte interactive
+
+## Premiers résultats
+
+Scores sur les photos de validation, avec une tolérance de 3 pixels (60 cm).
+
+| Méthode | Rappel | Précision | F1 |
+|---|---|---|---|
+| Méthode simple, seuil 60 | environ 0,85 | environ 0,71 | environ 0,77 |
+| U-Net | à venir | à venir | à venir |
 
 ## Lancer le projet
 
